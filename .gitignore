@@ -1,0 +1,82 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment Variables
+.env
+.env.example
+.env.local
+.env.production
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+*.db
+*.sqlite3
+
+# Kiro prompts
+.kiro/
+# Debug and ad-hoc scripts (not part of service source)
+test_*.py
+diagnose_*.py
+check_*.py
+verify_*.py
+create_*.py
+fix_*.py
+decode_*.py
+fetch_*.py
+generate_*.py
+process_*.py
+quick_*.py
+setup_*.sh
+find_*.sh
+QUICK_FIX.sh
+extract_jwt_secret.py
+azure_verification_summary.txt
+gateway_spec.json
+llm_gateway_openapi.json
+test_scan_document.txt
+*_COMPLETE.md
+*_FIXED.md
+*_FIX.md
+*_SUMMARY.md
+*_GUIDE.md
+*_SETUP.md
+*_STATUS.md
+*_RESULTS.md
+*_DIAGNOSIS.md
+*_ISSUES*.md
+*_REPORT.md
+*.pdf
+containerapp-config.yaml
